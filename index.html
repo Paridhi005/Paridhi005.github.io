@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paridhi Sureka — Data &amp; BI Analyst | AI-Driven Analytics</title>
+  <meta name="description" content="Portfolio of Paridhi Sureka — Data & Business Intelligence Analyst and MCA candidate in Mumbai specializing in SQL, Power BI, Tableau, Excel, Python, and AI-Driven Analytics." />
+  <meta name="author" content="Paridhi Sureka" />
+
+  <!-- Open Graph / LinkedIn & Social Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Paridhi Sureka — Data &amp; BI Analyst | AI-Driven Analytics" />
+  <meta property="og:description" content="Turning financial, operational, and real-world datasets into audited insights, interactive BI dashboards, and AI decision tools." />
+  <meta property="og:url" content="https://paridhi005.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Paridhi Sureka — Data &amp; BI Analyst" />
+  <meta name="twitter:description" content="SQL · Power BI · Tableau · Excel · Python · Applied AI Portfolio" />
+
+  <!-- Google Fonts: Instrument Serif (Editorial Display), Plus Jakarta Sans (UI/Body), JetBrains Mono (Metrics/Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       DUAL-PERSONALITY THEME TOKENS
+       Default Light Mode = Editorial Cobalt (#1E40AF + #B45309 on #FAF8F5)
+       Default Dark Mode  = Executive Dark  (#60A5FA + #F59E0B on #0B0F19)
+       (You can paste your copied Palette Studio CSS right here!)
+       ========================================================================= */
+    :root,
+    [data-theme="light"] {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-alt: #F3EFE8;
+      --nav-bg: rgba(250, 248, 245, 0.88);
+      --border: #E7E2D8;
+      --border-strong: #D4CDC0;
+      --text: #14181F;
+      --text-secondary: #525A66;
+      --text-muted: #767E8A;
+      --accent: #1E40AF;
+      --accent-soft: rgba(30, 64, 175, 0.10);
+      --accent-contrast: #FFFFFF;
+      --accent-2: #B45309;
+      --accent-2-soft: rgba(180, 83, 9, 0.10);
+      --shadow-card: 0 1px 2px rgba(20, 24, 31, 0.04), 0 8px 24px -12px rgba(20, 24, 31, 0.08);
+      --shadow-card-hover: 0 14px 32px -12px rgba(30, 64, 175, 0.16), 0 2px 6px rgba(20, 24, 31, 0.06);
+      --grid-dot: transparent;
+      --glow-opacity: 0;
+      --modal-backdrop: rgba(20, 24, 31, 0.56);
+      --chip-bg: #F4F1EA;
+      --chip-text: #27303F;
+      --code-bg: #F3EFE8;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0B0F19;
+      --surface: #121826;
+      --surface-alt: #1A2234;
+      --nav-bg: rgba(11, 15, 25, 0.84);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --accent: #60A5FA;
+      --accent-soft: rgba(96, 165, 250, 0.14);
+      --accent-contrast: #090D16;
+      --accent-2: #F59E0B;
+      --accent-2-soft: rgba(245, 158, 11, 0.14);
+      --shadow-card: 0 8px 30px -12px rgba(0, 0, 0, 0.55);
+      --shadow-card-hover: 0 16px 40px -12px rgba(96, 165, 250, 0.18), 0 0 0 1px rgba(96, 165, 250, 0.28);
+      --grid-dot: rgba(148, 163, 184, 0.11);
+      --glow-opacity: 1;
+      --modal-backdrop: rgba(3, 6, 12, 0.78);
+      --chip-bg: rgba(30, 41, 59, 0.82);
+      --chip-text: #E2E8F0;
+      --code-bg: rgba(11, 15, 25, 0.9);
+    }
+
+    /* Base Styling & Smooth Theme Transitions */
+    html {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      transition: background-color 0.3s ease, color 0.3s ease;
+      background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+      background-size: 26px 26px;
+      overflow-x: hidden;
+    }
+
+    .theme-surface {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      transition: background-color 0.28s ease, border-color 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+    }
+
+    .card-interactive:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--accent);
+    }
+
+    .card-highlighted {
+      border-color: var(--accent) !important;
+      box-shadow: 0 0 0 2px var(--accent-soft), var(--shadow-card-hover) !important;
+    }
+
+    .theme-surface-alt {
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .text-primary { color: var(--text); }
+    .text-secondary { color: var(--text-secondary); }
+    .text-muted { color: var(--text-muted); }
+    .text-accent { color: var(--accent); }
+    .text-accent-2 { color: var(--accent-2); }
+    .bg-accent { background-color: var(--accent); color: var(--accent-contrast); }
+    .bg-accent-soft { background-color: var(--accent-soft); }
+    .bg-accent-2-soft { background-color: var(--accent-2-soft); }
+    .border-hairline { border-color: var(--border); }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+      transition: all 0.2s ease;
+    }
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      transition: all 0.2s ease;
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .chip {
+      background-color: var(--chip-bg);
+      color: var(--chip-text);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .chip-active,
+    .skill-chip:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Ambient Glows for Executive Dark Mode */
+    .dark-ambient-glow {
+      opacity: var(--glow-opacity);
+      transition: opacity 0.4s ease;
+      pointer-events: none;
+    }
+
+    /* Editorial Hairline Rule */
+    .editorial-rule {
+      height: 1px;
+      background: linear-gradient(90deg, var(--border-strong), var(--border) 70%, transparent);
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulse Dot */
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.65); opacity: 0.35; }
+    }
+    .pulse-ring {
+      animation: pulseDot 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+    /* Modal & Panel Animation */
+    .modal-panel {
+      animation: modalIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Native Color Input Polish */
+    input[type="color"] {
+      -webkit-appearance: none;
+      border: 1px solid var(--border-strong);
+      padding: 0;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+    input[type="color"]::-webkit-color-swatch { border: none; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Ambient Dark-Mode Glow Layers (Dynamically Tinted via --accent / --accent-2) -->
+  <div class="dark-ambient-glow fixed inset-0 overflow-hidden -z-10" aria-hidden="true">
+    <div class="absolute -top-32 right-0 w-[520px] h-[520px] rounded-full blur-[130px] opacity-20" style="background: var(--accent);"></div>
+    <div class="absolute top-[45%] -left-24 w-[440px] h-[440px] rounded-full blur-[130px] opacity-15" style="background: var(--accent-2);"></div>
+  </div>
+
+  <!-- =====================================================================
+       1. STICKY HEADER
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-hairline" style="background-color: var(--nav-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Left: Serif Wordmark -->
+      <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center font-serif text-lg tracking-tight bg-accent transition-transform group-hover:scale-105">
+          PS
+        </span>
+        <span class="font-serif text-xl sm:text-2xl tracking-tight text-primary flex items-center gap-1.5">
+          Paridhi Sureka
+        </span>
+      </a>
+
+      <!-- Center: Anchor Links (Desktop) -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-secondary" aria-label="Primary Navigation">
+        <a href="#work" class="hover:text-accent transition-colors">Work</a>
+        <a href="#experience" class="hover:text-accent transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
+        <a href="#beyond" class="hover:text-accent transition-colors">Beyond Data</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right: Light/Dark Toggle + Resume CTA + Mobile Menu -->
+      <div class="flex items-center gap-2.5">
+        <button
+          id="themeToggleBtn"
+          type="button"
+          class="theme-surface px-3 py-1.5 rounded-full flex items-center gap-2 text-xs font-medium text-primary hover:border-[var(--accent)] transition-all cursor-pointer"
+          aria-label="Toggle between Editorial Light and Executive Dark theme"
+          title="Switch between Editorial Light and Executive Dark"
+        >
+          <span id="themeIcon" class="flex items-center justify-center text-accent"></span>
+          <span id="themeLabel" class="hidden sm:inline font-mono tracking-tight">Editorial Light</span>
+        </button>
+
+        <a
+          href="assets/Paridhi_Sureka_Data_Analyst_Resume.pdf"
+          download="Paridhi_Sureka_Data_Analyst_Resume.pdf"
+          onclick="handleResumeDownload(event)"
+          class="btn-primary px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium inline-flex items-center gap-1.5 shadow-sm"
+        >
+          <span>Resume ↓</span>
+        </a>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="md:hidden p-2 rounded-lg theme-surface text-primary"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-hairline px-4 py-4 space-y-1.5" style="background-color: var(--bg);">
+      <a href="#work" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-primary hover:bg-accent-soft hover:text-accent">Work &amp; Case Studies</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-primary hover:bg-accent-soft hover:text-accent">Experience &amp; Education</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-primary hover:bg-accent-soft hover:text-accent">Interactive Skills</a>
+      <a href="#beyond" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-primary hover:bg-accent-soft hover:text-accent">Beyond the Dashboards</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-primary hover:bg-accent-soft hover:text-accent">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- =====================================================================
+         2. HERO SECTION (Above the Fold)
+         ===================================================================== -->
+    <section class="pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- Left Column: Positioning & CTAs -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Eyebrow Pill -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full theme-surface text-xs font-medium text-secondary">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="pulse-ring absolute inline-flex h-full w-full rounded-full" style="background-color: var(--accent);"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5" style="background-color: var(--accent);"></span>
+            </span>
+            <span>Open to Data Analyst · BI Analyst · AI-Driven Analytics Roles · Mumbai / Remote</span>
+          </div>
+
+          <!-- Display H1 -->
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.25rem] leading-[1.03] tracking-tight text-primary">
+            Data &amp; BI Analyst<br />
+            <span class="italic text-accent">AI-Driven Analytics</span>
+          </h1>
+
+          <!-- Concise Intro -->
+          <p class="text-base sm:text-lg text-secondary leading-relaxed max-w-2xl">
+            MCA candidate (<span class="font-mono text-primary font-medium">8.86 CGPA</span>) &amp; Commerce graduate (<span class="font-mono text-primary font-medium">9.47 CGPA</span>) bridging financial acumen, business intelligence, and applied AI—turning messy operational and financial datasets into audited insights, interactive dashboards, and AI decision tools.
+          </p>
+
+          <!-- Primary CTA Row -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#work" class="btn-primary px-6 py-3 rounded-xl text-sm font-semibold inline-flex items-center gap-2 shadow-sm">
+              <span>Explore Case Studies</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <a
+              href="assets/Paridhi_Sureka_Data_Analyst_Resume.pdf"
+              download="Paridhi_Sureka_Data_Analyst_Resume.pdf"
+              onclick="handleResumeDownload(event)"
+              class="btn-secondary px-5 py-3 rounded-xl text-sm font-semibold inline-flex items-center gap-2"
+            >
+              <span>Download Resume</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+            </a>
+          </div>
+
+          <!-- Clean Secondary Link Row -->
+          <div class="pt-3 flex flex-wrap items-center gap-2.5 border-t border-hairline">
+            <a href="https://www.linkedin.com/in/paridhi-sureka-19m05/" target="_blank" rel="noopener noreferrer" class="chip px-3 py-1.5 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 hover:border-[var(--accent)] hover:text-accent">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Paridhi005/Paridhi005" target="_blank" rel="noopener noreferrer" class="chip px-3 py-1.5 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 hover:border-[var(--accent)] hover:text-accent">
+              <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              GitHub
+            </a>
+            <a href="https://public.tableau.com/app/profile/paridhi005/vizzes" target="_blank" rel="noopener noreferrer" class="chip px-3 py-1.5 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 hover:border-[var(--accent)] hover:text-accent">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M3 12h18M7.5 7.5v3M6 9h3M16.5 7.5v3M15 9h3M7.5 13.5v3M6 15h3M16.5 13.5v3M15 15h3"/></svg>
+              Tableau Public
+            </a>
+            <button
+              type="button"
+              onclick="copyEmail()"
+              class="chip px-3 py-1.5 rounded-lg text-xs font-medium inline-flex items-center gap-1.5 hover:border-[var(--accent)] hover:text-accent cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Bento Grid (Portrait + 4 Headline Proof Tiles) -->
+        <div class="lg:col-span-5 space-y-3.5">
+          <!-- Portrait Card -->
+          <div class="theme-surface rounded-2xl p-4 flex items-center gap-4 relative overflow-hidden">
+            <div class="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden flex-shrink-0 border border-hairline bg-accent-soft flex items-center justify-center">
+              <!-- Stylized Editorial Monogram Fallback -->
+              <svg class="w-full h-full" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="120" height="120" fill="var(--accent)" fill-opacity="0.08"/>
+                <circle cx="60" cy="60" r="44" stroke="var(--accent)" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+                <path d="M22 92 L46 66 L68 78 L98 38" stroke="var(--accent-2)" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="60" y="70" text-anchor="middle" font-family="'Instrument Serif', Georgia, serif" font-size="40" fill="var(--accent)">PS</text>
+              </svg>
+              <!-- Real Portrait: overlays automatically when assets/profile.jpg is added -->
+              <img
+                src="assets/profile.jpg"
+                alt="Paridhi Sureka — Data & BI Analyst"
+                class="absolute inset-0 w-full h-full object-cover"
+                onload="document.getElementById('portraitHint').style.display='none';"
+                onerror="this.remove();"
+              />
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <h2 class="font-semibold text-base text-primary truncate">Paridhi Sureka</h2>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider bg-accent-soft text-accent">Mumbai, IN</span>
+              </div>
+              <p class="text-xs text-secondary mt-1 leading-relaxed">
+                Bridging commerce acumen, business intelligence, and applied AI auditing.
+              </p>
+              <p id="portraitHint" class="text-[11px] font-mono text-muted mt-1.5 truncate">
+                Photo slot → assets/profile.jpg
+              </p>
+            </div>
+          </div>
+
+          <!-- 4 Headline Proof Tiles -->
+          <div class="grid grid-cols-2 gap-3.5">
+            <div class="theme-surface rounded-2xl p-4">
+              <div class="font-mono text-2xl sm:text-[1.65rem] font-semibold text-accent tracking-tight">98.8%</div>
+              <div class="text-xs font-semibold text-primary mt-1">VeriVis Lite F1-Score</div>
+              <p class="text-[11px] text-secondary mt-0.5 leading-snug">5× fewer false positives vs. vision-only LLMs</p>
+            </div>
+
+            <div class="theme-surface rounded-2xl p-4">
+              <div class="font-mono text-2xl sm:text-[1.65rem] font-semibold text-primary tracking-tight">541K+</div>
+              <div class="text-xs font-semibold text-primary mt-1">Rows Audited</div>
+              <p class="text-[11px] text-secondary mt-0.5 leading-snug">Automated retail &amp; supply-chain integrity testing</p>
+            </div>
+
+            <div class="theme-surface rounded-2xl p-4">
+              <div class="font-mono text-2xl sm:text-[1.65rem] font-semibold text-accent-2 tracking-tight">99.20<span class="text-sm">%ile</span></div>
+              <div class="text-xs font-semibold text-primary mt-1">MAH MCA CET 2025</div>
+              <p class="text-[11px] text-secondary mt-0.5 leading-snug">8.86 MCA &amp; 9.47 B.Com CGPA</p>
+            </div>
+
+            <div class="theme-surface rounded-2xl p-4">
+              <div class="font-mono text-2xl sm:text-[1.65rem] font-semibold text-primary tracking-tight">6+ Tools</div>
+              <div class="text-xs font-semibold text-primary mt-1">Full Analytics Stack</div>
+              <p class="text-[11px] text-secondary mt-0.5 leading-snug">SQL · Power BI · Tableau · Excel · Python · AI</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="editorial-rule"></div>
+
+    <!-- =====================================================================
+         3. WORK / FEATURED PROJECTS SECTION (#work)
+         ===================================================================== -->
+    <section id="work" class="py-16 sm:py-20 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-accent font-medium">Selected Case Studies</span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-primary mt-1">Featured Analytics &amp; AI Work</h2>
+          <p class="text-sm sm:text-base text-secondary mt-2 max-w-xl">
+            Click any project card to open its structured case study — from business question and data prep to verified findings.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by category">
+          <button type="button" data-filter="all" class="filter-btn chip chip-active px-3.5 py-2 rounded-full text-xs font-medium cursor-pointer">All</button>
+          <button type="button" data-filter="bi" class="filter-btn chip px-3.5 py-2 rounded-full text-xs font-medium cursor-pointer">BI &amp; Dashboards</button>
+          <button type="button" data-filter="sql-python" class="filter-btn chip px-3.5 py-2 rounded-full text-xs font-medium cursor-pointer">SQL &amp; Python</button>
+          <button type="button" data-filter="ai" class="filter-btn chip px-3.5 py-2 rounded-full text-xs font-medium cursor-pointer">AI &amp; Engineering</button>
+        </div>
+      </div>
+
+      <!-- Active Skill Filter Banner (Shown when user clicks a skill in #skills) -->
+      <div id="activeSkillBanner" class="hidden mb-6 theme-surface-alt rounded-2xl px-4 py-3 flex items-center justify-between gap-3">
+        <div class="text-xs sm:text-sm text-primary">
+          Showing projects using <span id="activeSkillName" class="font-mono font-semibold text-accent"></span>
+        </div>
+        <button type="button" onclick="clearSkillHighlight()" class="text-xs font-mono text-secondary hover:text-accent underline cursor-pointer">
+          Clear highlight
+        </button>
+      </div>
+
+      <!-- A) FULL-WIDTH FLAGSHIP SPOTLIGHT: VeriVis Lite -->
+      <article
+        id="project-verivis-lite"
+        data-categories="all ai sql-python"
+        data-project-id="verivis-lite"
+        class="project-item theme-surface card-interactive rounded-3xl p-6 sm:p-8 mb-8 cursor-pointer relative overflow-hidden"
+        onclick="openCaseStudy('verivis-lite')"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold uppercase tracking-wider bg-accent">
+                Flagship Research
+              </span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-accent-soft text-accent">
+                Master's Research Project · Dec 2026
+              </span>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-3xl sm:text-4xl text-primary leading-tight">
+                VeriVis Lite — BI Auditing &amp; Auto-Repair Engine
+              </h3>
+              <p class="text-xs sm:text-sm font-mono text-muted mt-1">
+                Python · DuckDB · SciPy · Pandas · Streamlit
+              </p>
+            </div>
+
+            <p class="text-sm sm:text-base text-secondary leading-relaxed">
+              Provenance-grounded 3-layer audit &amp; auto-repair engine detecting silent row drops, Simpson's paradox, and visual distortions missed by vision-only LLMs across Supply Chain &amp; Retail datasets up to <strong class="text-primary">541,000 rows</strong>.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+              <div class="theme-surface-alt rounded-xl px-3.5 py-2.5">
+                <div class="font-mono text-sm font-semibold text-accent">98.8% F1-Score</div>
+                <div class="text-[11px] text-secondary">60-case benchmark</div>
+              </div>
+              <div class="theme-surface-alt rounded-xl px-3.5 py-2.5">
+                <div class="font-mono text-sm font-semibold text-primary">98.3% vs 63.3%</div>
+                <div class="text-[11px] text-secondary">vs. Gemini VLM (p = 9.54e-7)</div>
+              </div>
+              <div class="theme-surface-alt rounded-xl px-3.5 py-2.5">
+                <div class="font-mono text-sm font-semibold text-accent-2">5× Fewer Alarms</div>
+                <div class="text-[11px] text-secondary">Lower false-positive rate</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('verivis-lite')" class="btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 cursor-pointer">
+                <span>Read Case Study</span>
+              </button>
+              <a href="https://verivis-lite.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn-secondary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5">
+                <span>Live Demo ↗</span>
+              </a>
+              <a href="https://github.com/Ashutoshpandey636/verivis-lite" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-secondary hover:text-accent transition-colors">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual: Loads assets/verivis-lite.png with bespoke SVG audit fallback -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl theme-surface-alt p-5 overflow-hidden border border-hairline">
+              <img
+                src="assets/verivis-lite.png"
+                alt="VeriVis Lite BI Auditing & Auto-Repair Dashboard"
+                class="absolute inset-0 w-full h-full object-cover z-10"
+                onerror="this.remove();"
+              />
+              <!-- Bespoke SVG Audit Fallback (adapts to --accent & --accent-2) -->
+              <svg viewBox="0 0 380 230" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <text x="4" y="16" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--text-muted)">BENCHMARK · 60 TEST CASES</text>
+                <text x="376" y="16" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="var(--accent)">p = 9.54e-7</text>
+
+                <!-- Bar 1: VeriVis Lite -->
+                <text x="4" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="var(--text)">VeriVis Lite (Provenance)</text>
+                <text x="376" y="44" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="var(--accent)">98.3%</text>
+                <rect x="4" y="52" width="372" height="10" rx="5" fill="var(--border)"/>
+                <rect x="4" y="52" width="365" height="10" rx="5" fill="var(--accent)"/>
+
+                <!-- Bar 2: Vision-Only LLM -->
+                <text x="4" y="86" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--text-secondary)">Gemini Vision-Only Baseline</text>
+                <text x="376" y="86" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="var(--text-secondary)">63.3%</text>
+                <rect x="4" y="94" width="372" height="10" rx="5" fill="var(--border)"/>
+                <rect x="4" y="94" width="235" height="10" rx="5" fill="var(--accent-2)" fill-opacity="0.75"/>
+
+                <line x1="4" y1="126" x2="376" y2="126" stroke="var(--border)" stroke-dasharray="3 3"/>
+                <text x="4" y="146" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">3-LAYER PROVENANCE ARCHITECTURE</text>
+
+                <!-- 3-Layer Cards -->
+                <rect x="4" y="158" width="116" height="64" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
+                <text x="62" y="177" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="var(--accent)">LAYER 1</text>
+                <text x="62" y="195" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="var(--text)">Data Integrity</text>
+                <text x="62" y="210" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="var(--text-secondary)">DuckDB · SciPy</text>
+
+                <rect x="132" y="158" width="116" height="64" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+                <text x="190" y="177" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="var(--text-muted)">LAYER 2</text>
+                <text x="190" y="195" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="var(--text)">Visual Linter</text>
+                <text x="190" y="210" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="var(--text-secondary)">Axis &amp; Scale</text>
+
+                <rect x="260" y="158" width="116" height="64" rx="10" fill="var(--surface)" stroke="var(--border)"/>
+                <text x="318" y="177" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="var(--accent-2)">LAYER 3</text>
+                <text x="318" y="195" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="var(--text)">Auto-Repair</text>
+                <text x="318" y="210" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="var(--text-secondary)">Grounded Fix</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- B) 6-CARD FILTERABLE PROJECT GRID -->
+      <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- CARD 1: Power BI Data Professional Survey -->
+        <article
+          id="project-powerbi-survey"
+          data-categories="all bi"
+          data-project-id="powerbi-survey"
+          class="project-item theme-surface card-interactive rounded-2xl overflow-hidden flex flex-col cursor-pointer"
+          onclick="openCaseStudy('powerbi-survey')"
+        >
+          <div class="relative h-44 theme-surface-alt border-b border-hairline p-4 flex items-center justify-center overflow-hidden">
+            <img src="assets/powerbi-survey.png" alt="Power BI Data Professional Survey Breakdown" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.remove();" />
+            <svg viewBox="0 0 320 140" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="14" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">POWER BI · 630 RESPONDENTS</text>
+              <text x="320" y="14" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600" fill="var(--accent)">27 FIELDS</text>
+              <rect x="0" y="28" width="185" height="102" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="12" y="46" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600" fill="var(--text)">Avg Salary by Role</text>
+              <rect x="12" y="58" width="150" height="10" rx="4" fill="var(--accent)"/>
+              <text x="12" y="79" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="var(--text-secondary)">Data Scientist · ~$94K</text>
+              <rect x="12" y="88" width="110" height="10" rx="4" fill="var(--accent)" fill-opacity="0.55"/>
+              <rect x="12" y="106" width="84" height="10" rx="4" fill="var(--accent)" fill-opacity="0.35"/>
+
+              <rect x="198" y="28" width="122" height="46" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="259" y="50" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="var(--accent)">5.74/10</text>
+              <text x="259" y="65" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-muted)">Work/Life Balance</text>
+
+              <rect x="198" y="84" width="122" height="46" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="259" y="106" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="var(--accent-2)">4.27/10</text>
+              <text x="259" y="121" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-muted)">Salary Satisfaction</text>
+            </svg>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-[11px] font-mono text-muted mb-1.5">
+              <span class="text-accent font-medium">BI &amp; Dashboards</span>
+              <span>Nov 2026</span>
+            </div>
+            <h3 class="font-serif text-2xl text-primary leading-snug">Data Professional Survey Breakdown</h3>
+            <p class="text-xs sm:text-sm text-secondary mt-2 leading-relaxed flex-1">
+              630 global respondents across 27 fields; Data Scientists avg ~$94K, Python leads with 400+ votes, and Work/Life Balance (5.74/10) outpaces Salary Satisfaction (4.27/10).
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Power BI</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Power Query</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">DAX</span>
+            </div>
+            <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('powerbi-survey')" class="text-accent hover:underline cursor-pointer">Case Study →</button>
+              <div class="flex items-center gap-3 text-secondary">
+                <a href="https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio/tree/main/03-Power-BI-Projects" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Repo ↗</a>
+                <a href="https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio/blob/main/03-Power-BI-Projects/README.md" target="_blank" rel="noopener noreferrer" class="hover:text-primary">README ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2: Global Layoffs SQL Cleaning & EDA -->
+        <article
+          id="project-sql-layoffs"
+          data-categories="all sql-python"
+          data-project-id="sql-layoffs"
+          class="project-item theme-surface card-interactive rounded-2xl overflow-hidden flex flex-col cursor-pointer"
+          onclick="openCaseStudy('sql-layoffs')"
+        >
+          <div class="relative h-44 theme-surface-alt border-b border-hairline p-4 flex items-center justify-center overflow-hidden">
+            <img src="assets/sql-layoffs.png" alt="Global Layoffs SQL Cleaning & Trend EDA" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.remove();" />
+            <svg viewBox="0 0 320 140" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="14" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">MYSQL · CLEANING &amp; EDA</text>
+              <text x="320" y="14" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600" fill="var(--accent-2)">80,998 IN 2020</text>
+              <rect x="0" y="26" width="320" height="62" rx="8" fill="var(--code-bg)" stroke="var(--border)"/>
+              <text x="12" y="46" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--accent)">DENSE_RANK() OVER (</text>
+              <text x="20" y="62" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-secondary)">PARTITION BY years ORDER BY total DESC</text>
+              <text x="12" y="78" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--accent-2)">) AS top_5_shift -- Travel → Big Tech</text>
+              <rect x="0" y="98" width="154" height="32" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="77" y="118" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text)">Apr–May '20: ~65%</text>
+              <rect x="166" y="98" width="154" height="32" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="243" y="118" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--accent)">Meta 11K · Amzn 10.1K</text>
+            </svg>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-[11px] font-mono text-muted mb-1.5">
+              <span class="text-accent font-medium">SQL &amp; Python</span>
+              <span>Oct 2026</span>
+            </div>
+            <h3 class="font-serif text-2xl text-primary leading-snug">Global Layoffs: SQL Cleaning &amp; Trend EDA</h3>
+            <p class="text-xs sm:text-sm text-secondary mt-2 leading-relaxed flex-1">
+              Staging, deduplication &amp; rolling window EDA: ~65% of 2020's 80,998 layoffs hit in Apr–May; top-5 shifted from Travel (Uber, Booking) to Big Tech (Meta, Amazon).
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">MySQL</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">CTEs</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">DENSE_RANK</span>
+            </div>
+            <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('sql-layoffs')" class="text-accent hover:underline cursor-pointer">Case Study →</button>
+              <div class="flex items-center gap-3 text-secondary">
+                <a href="https://github.com/Paridhi005/MySQL-Data-Analysis-Portfolio/tree/main/04-Data-Cleaning-Project" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Cleaning ↗</a>
+                <a href="https://github.com/Paridhi005/MySQL-Data-Analysis-Portfolio" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Full Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3: Tableau Visual Stories -->
+        <article
+          id="project-tableau-stories"
+          data-categories="all bi"
+          data-project-id="tableau-stories"
+          class="project-item theme-surface card-interactive rounded-2xl overflow-hidden flex flex-col cursor-pointer"
+          onclick="openCaseStudy('tableau-stories')"
+        >
+          <div class="relative h-44 theme-surface-alt border-b border-hairline p-4 flex items-center justify-center overflow-hidden">
+            <img src="assets/tableau-stories.png" alt="Tableau Visual Stories: Rental Analysis & Happiness Index" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.remove();" />
+            <svg viewBox="0 0 320 140" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="14" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">TABLEAU PUBLIC</text>
+              <text x="320" y="14" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600" fill="var(--accent-2)">2 LIVE VIZZES</text>
+              <rect x="0" y="28" width="154" height="102" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="12" y="46" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--text)">Rental Analysis</text>
+              <rect x="16" y="88" width="22" height="30" rx="3" fill="var(--accent)" fill-opacity="0.35"/>
+              <rect x="46" y="70" width="22" height="48" rx="3" fill="var(--accent)" fill-opacity="0.65"/>
+              <rect x="76" y="56" width="22" height="62" rx="3" fill="var(--accent)"/>
+              <rect x="106" y="78" width="22" height="40" rx="3" fill="var(--accent)" fill-opacity="0.5"/>
+
+              <rect x="166" y="28" width="154" height="102" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="178" y="46" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--text)">Happiness Index</text>
+              <rect x="178" y="64" width="124" height="8" rx="4" fill="var(--accent-2)"/>
+              <rect x="178" y="82" width="98" height="8" rx="4" fill="var(--accent-2)" fill-opacity="0.7"/>
+              <rect x="178" y="100" width="72" height="8" rx="4" fill="var(--accent-2)" fill-opacity="0.45"/>
+            </svg>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-[11px] font-mono text-muted mb-1.5">
+              <span class="text-accent font-medium">BI &amp; Dashboards</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-serif text-2xl text-primary leading-snug">Tableau Stories: Rental &amp; Happiness Index</h3>
+            <p class="text-xs sm:text-sm text-secondary mt-2 leading-relaxed flex-1">
+              Dual interactive Tableau Public showcase exploring rental market insights alongside cross-regional Happiness Index visual storytelling.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Tableau Public</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Stories</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Calculated Fields</span>
+            </div>
+            <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('tableau-stories')" class="text-accent hover:underline cursor-pointer">Case Study →</button>
+              <div class="flex items-center gap-2.5 text-secondary">
+                <a href="https://public.tableau.com/app/profile/paridhi005/viz/RentalAnalysis_17945818122090/Dashboard1" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Rental ↗</a>
+                <a href="https://public.tableau.com/app/profile/paridhi005/viz/HappinessIndex_17945799443710/HappinessIndexStory" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Story ↗</a>
+                <a href="https://github.com/Paridhi005/Tableau-Data-Visualization-Portfolio" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4: Python Automation & Web Scraping Suite -->
+        <article
+          id="project-python-scraping"
+          data-categories="all sql-python"
+          data-project-id="python-scraping"
+          class="project-item theme-surface card-interactive rounded-2xl overflow-hidden flex flex-col cursor-pointer"
+          onclick="openCaseStudy('python-scraping')"
+        >
+          <div class="relative h-44 theme-surface-alt border-b border-hairline p-4 flex items-center justify-center overflow-hidden">
+            <img src="assets/python-scraping.png" alt="Python Automation & Web Scraping Suite" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.remove();" />
+            <svg viewBox="0 0 320 140" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="14" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">PYTHON · ETL &amp; AUTOMATION</text>
+              <text x="320" y="14" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600" fill="var(--accent)">8+ NOTEBOOKS</text>
+              <rect x="0" y="36" width="88" height="54" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="44" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="var(--text)">HTML</text>
+              <text x="44" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-muted)">Wikipedia</text>
+
+              <path d="M94 63 H110" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+
+              <rect x="116" y="36" width="88" height="54" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/>
+              <text x="160" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="var(--accent)">BS4</text>
+              <text x="160" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-secondary)">Parse Table</text>
+
+              <path d="M210 63 H226" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+
+              <rect x="232" y="36" width="88" height="54" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="276" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="var(--accent-2)">Pandas</text>
+              <text x="276" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-muted)">Clean CSV</text>
+
+              <text x="0" y="120" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-secondary)">+ Automated Local File Sorter Utility</text>
+            </svg>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-[11px] font-mono text-muted mb-1.5">
+              <span class="text-accent font-medium">SQL &amp; Python</span>
+              <span>Dec 2026</span>
+            </div>
+            <h3 class="font-serif text-2xl text-primary leading-snug">Python Automation &amp; Web Scraping Suite</h3>
+            <p class="text-xs sm:text-sm text-secondary mt-2 leading-relaxed flex-1">
+              Wikipedia largest Indian companies financial scraper exporting clean Pandas DataFrames to CSV, plus a local Automated File Sorter utility.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Python</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">BeautifulSoup</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Pandas</span>
+            </div>
+            <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('python-scraping')" class="text-accent hover:underline cursor-pointer">Case Study →</button>
+              <a href="https://github.com/Paridhi005/Python-Programming-Portfolio" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-primary">GitHub Repo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5: Bike Sales Interactive Dashboard -->
+        <article
+          id="project-excel-bikes"
+          data-categories="all bi"
+          data-project-id="excel-bikes"
+          class="project-item theme-surface card-interactive rounded-2xl overflow-hidden flex flex-col cursor-pointer"
+          onclick="openCaseStudy('excel-bikes')"
+        >
+          <div class="relative h-44 theme-surface-alt border-b border-hairline p-4 flex items-center justify-center overflow-hidden">
+            <img src="assets/excel-bikes.png" alt="Excel Bike Sales Interactive Dashboard" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.remove();" />
+            <svg viewBox="0 0 320 140" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="14" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">MICROSOFT EXCEL · PIVOTS</text>
+              <text x="320" y="14" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600" fill="var(--accent)">1,000 ROWS</text>
+              <rect x="0" y="28" width="96" height="102" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="12" y="45" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="var(--text-muted)">SLICERS</text>
+              <rect x="10" y="54" width="76" height="18" rx="4" fill="var(--accent-soft)"/>
+              <text x="18" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" font-weight="600" fill="var(--accent)">Region</text>
+              <rect x="10" y="78" width="76" height="18" rx="4" fill="var(--chip-bg)"/>
+              <text x="18" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-secondary)">Age Bracket</text>
+              <rect x="10" y="102" width="76" height="18" rx="4" fill="var(--chip-bg)"/>
+              <text x="18" y="114" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.5" fill="var(--text-secondary)">Commute</text>
+
+              <rect x="108" y="28" width="212" height="102" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="122" y="46" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--text)">Avg Income vs. Purchase</text>
+              <rect x="128" y="84" width="32" height="34" rx="4" fill="var(--accent)" fill-opacity="0.4"/>
+              <rect x="172" y="60" width="32" height="58" rx="4" fill="var(--accent)"/>
+              <rect x="216" y="72" width="32" height="46" rx="4" fill="var(--accent-2)" fill-opacity="0.75"/>
+              <rect x="260" y="66" width="32" height="52" rx="4" fill="var(--accent)" fill-opacity="0.7"/>
+            </svg>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-[11px] font-mono text-muted mb-1.5">
+              <span class="text-accent font-medium">BI &amp; Dashboards</span>
+              <span>Nov 2026</span>
+            </div>
+            <h3 class="font-serif text-2xl text-primary leading-snug">Bike Sales Interactive Dashboard</h3>
+            <p class="text-xs sm:text-sm text-secondary mt-2 leading-relaxed flex-1">
+              1,000-row retail dataset transformed into a dynamic slicer-driven executive Excel dashboard comparing income, age brackets, and commute distance.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Microsoft Excel</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Pivot Tables</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Slicers</span>
+            </div>
+            <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('excel-bikes')" class="text-accent hover:underline cursor-pointer">Case Study →</button>
+              <a href="https://github.com/Paridhi005/Excel-Data-Analysis-Portfolio/tree/main/03-Excel-Projects" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-primary">GitHub Repo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6: NoteMind AI -->
+        <article
+          id="project-notemind-ai"
+          data-categories="all ai"
+          data-project-id="notemind-ai"
+          class="project-item theme-surface card-interactive rounded-2xl overflow-hidden flex flex-col cursor-pointer"
+          onclick="openCaseStudy('notemind-ai')"
+        >
+          <div class="relative h-44 theme-surface-alt border-b border-hairline p-4 flex items-center justify-center overflow-hidden">
+            <img src="assets/notemind-ai.png" alt="NoteMind AI Academic Knowledge Assistant" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.remove();" />
+            <svg viewBox="0 0 320 140" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="0" y="14" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="var(--text-muted)">MERN + GEMINI API</text>
+              <text x="320" y="14" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600" fill="var(--accent)">LIVE ON VERCEL</text>
+              <rect x="0" y="28" width="320" height="40" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="14" y="52" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--text)">Lecture_Notes.pdf</text>
+              <rect x="242" y="38" width="64" height="20" rx="10" fill="var(--accent-soft)"/>
+              <text x="274" y="51" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="600" fill="var(--accent)">INDEXED</text>
+
+              <rect x="0" y="80" width="100" height="48" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="50" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--text-secondary)">Summary</text>
+
+              <rect x="110" y="80" width="100" height="48" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/>
+              <text x="160" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--accent)">Instant Q&amp;A</text>
+
+              <rect x="220" y="80" width="100" height="48" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+              <text x="270" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--accent-2)">Quizzes</text>
+            </svg>
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-[11px] font-mono text-muted mb-1.5">
+              <span class="text-accent font-medium">AI &amp; Engineering</span>
+              <span>Jul 2026</span>
+            </div>
+            <h3 class="font-serif text-2xl text-primary leading-snug">NoteMind AI — Knowledge Assistant</h3>
+            <p class="text-xs sm:text-sm text-secondary mt-2 leading-relaxed flex-1">
+              Full-stack PDF/note knowledge assistant with JWT auth, automated summaries, context-aware Q&amp;A, and AI quizzes/flashcards.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mt-4">
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">Gemini API</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">React</span>
+              <span class="chip px-2 py-0.5 rounded text-[11px] font-mono">MongoDB</span>
+            </div>
+            <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs font-semibold" onclick="event.stopPropagation()">
+              <button type="button" onclick="openCaseStudy('notemind-ai')" class="text-accent hover:underline cursor-pointer">Case Study →</button>
+              <div class="flex items-center gap-3 text-secondary">
+                <a href="https://note-mind-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">Live Demo ↗</a>
+                <a href="https://github.com/Paridhi005/NoteMind-AI" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Compact R&D Strip: SilentSign -->
+      <div class="mt-6 theme-surface rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <span class="px-2.5 py-1 rounded-lg text-[11px] font-mono uppercase tracking-wider bg-accent-2-soft text-accent-2 font-semibold flex-shrink-0">
+            R&amp;D
+          </span>
+          <div>
+            <h4 class="text-sm sm:text-base font-semibold text-primary">SilentSign — Real-Time AI Sign Language Interpreter</h4>
+            <p class="text-xs text-secondary mt-0.5">
+              MERN Stack + Gesture Recognition, Sign-to-Text, Speech-to-Text &amp; Text-to-Speech.
+            </p>
+          </div>
+        </div>
+        <span class="text-xs font-mono text-muted flex-shrink-0">Repository coming soon</span>
+      </div>
+    </section>
+
+    <div class="editorial-rule"></div>
+
+    <!-- =====================================================================
+         4. INTERACTIVE SKILLS SECTION (#skills)
+         ===================================================================== -->
+    <section id="skills" class="py-16 sm:py-20 reveal">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-accent font-medium">Technical Capabilities</span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-primary mt-1">Interactive Skills Matrix</h2>
+        <p class="text-sm sm:text-base text-secondary mt-2 max-w-2xl">
+          Click any highlighted tool badge below to smoothly jump to and spotlight the matching projects in the Work section.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Card 1 -->
+        <div class="theme-surface rounded-2xl p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-primary flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent);"></span> SQL &amp; Databases
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-skill="MySQL" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">MySQL</button>
+            <button type="button" data-skill="DuckDB" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">DuckDB</button>
+            <button type="button" data-skill="MongoDB" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">MongoDB</button>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">CTEs</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Window Functions</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Stored Procedures</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Triggers</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="theme-surface rounded-2xl p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-primary flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent);"></span> BI &amp; Visualisation
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-skill="Power BI" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Power BI</button>
+            <button type="button" data-skill="DAX" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">DAX</button>
+            <button type="button" data-skill="Tableau" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Tableau</button>
+            <button type="button" data-skill="Streamlit" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Streamlit</button>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Power Query</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Data Modeling</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="theme-surface rounded-2xl p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-primary flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent);"></span> Python &amp; Statistical Auditing
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-skill="Python" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Python</button>
+            <button type="button" data-skill="Pandas" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Pandas</button>
+            <button type="button" data-skill="SciPy" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">SciPy</button>
+            <button type="button" data-skill="BeautifulSoup" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">BeautifulSoup</button>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Requests</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">EDA &amp; Data Auditing</span>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="theme-surface rounded-2xl p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-primary flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent-2);"></span> Spreadsheets &amp; Finance
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-skill="Excel" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Microsoft Excel</button>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">XLOOKUP / VLOOKUP</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Pivot Tables &amp; Slicers</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Tally &amp; Zoho</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Financial Reporting</span>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="theme-surface rounded-2xl p-5 space-y-3 md:col-span-2">
+          <h3 class="text-sm font-semibold text-primary flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent-2);"></span> AI &amp; Developer Tools
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-skill="Gemini API" class="skill-chip chip px-2.5 py-1 rounded-lg text-xs font-mono cursor-pointer">Gemini API</button>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Generative AI</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Prompt Engineering</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Git &amp; GitHub</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Jupyter</span>
+            <span class="chip px-2.5 py-1 rounded-lg text-xs font-mono opacity-85">Google Colab</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="editorial-rule"></div>
+
+    <!-- =====================================================================
+         5. EXPERIENCE & EDUCATION SECTION (#experience)
+         ===================================================================== -->
+    <section id="experience" class="py-16 sm:py-20 reveal">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-accent font-medium">Background &amp; Credentials</span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-primary mt-1">Experience &amp; Education</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <!-- Left: Visual Experience Timeline -->
+        <div class="lg:col-span-7">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-muted mb-6">Work Experience</h3>
+          <div class="relative pl-6 border-l-2 border-hairline space-y-7">
+
+            <!-- Role 1 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full ring-4 ring-[var(--bg)]" style="background-color: var(--accent);"></span>
+              <div class="theme-surface rounded-2xl p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 class="font-semibold text-base text-primary">Subtitle Editor · FPS Subtitles</h4>
+                  <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-accent-soft text-accent">May 2025 – Aug 2025</span>
+                </div>
+                <div class="text-xs font-medium text-secondary mt-0.5">Remote</div>
+                <p class="mt-3 text-xs sm:text-sm text-secondary leading-relaxed">
+                  Delivered and quality-checked English subtitles across <strong class="text-primary">50+ international OTT projects</strong> under strict reading-speed, timing, and platform QA standards across Hindi and English audio.
+                </p>
+              </div>
+            </div>
+
+            <!-- Role 2 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full ring-4 ring-[var(--bg)]" style="background-color: var(--accent);"></span>
+              <div class="theme-surface rounded-2xl p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 class="font-semibold text-base text-primary">Accounts &amp; Tax · Gloval International</h4>
+                  <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-accent-soft text-accent">Jun 2024 – Jul 2024</span>
+                </div>
+                <div class="text-xs font-medium text-secondary mt-0.5">Mumbai, India</div>
+                <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-secondary list-disc list-inside leading-relaxed">
+                  <li>Partnered with Chartered Accountants to design financial charts and dashboards for <strong class="text-primary">Techno-Economic Viability (TEV)</strong> reports.</li>
+                  <li>Automated multi-year <strong class="text-primary">Tally</strong> ledger migrations via bank-statement conversion tools, eliminating manual data entry.</li>
+                  <li>Audited Income Tax discrepancies, assisted IT/GST filings, and managed Zoho invoicing and cash reconciliation.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Role 3 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full ring-4 ring-[var(--bg)]" style="background-color: var(--accent-2);"></span>
+              <div class="theme-surface rounded-2xl p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 class="font-semibold text-base text-primary">Digital Media Intern · Global Startup Summit</h4>
+                  <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-accent-2-soft text-accent-2">Dec 2022 – Feb 2023</span>
+                </div>
+                <div class="text-xs font-medium text-secondary mt-0.5">Mumbai, India</div>
+                <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-secondary list-disc list-inside leading-relaxed">
+                  <li>Worked directly with leadership in a lean, open-culture startup environment (<strong class="text-primary">manager recommendation letter available</strong>).</li>
+                  <li>Executed ~100 daily outreach calls with founders, directors, and CXOs; managed BookMyShow event listings and on-site operations for GSS Mumbai 2023 (<strong class="text-primary">500+ attendees</strong>).</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Education & Expandable Certifications -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <h3 class="font-mono text-xs uppercase tracking-wider text-muted mb-6">Education</h3>
+            <div class="space-y-3.5">
+              <div class="theme-surface rounded-2xl p-5">
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="font-semibold text-sm sm:text-base text-primary">Master of Computer Applications (MCA)</h4>
+                  <span class="font-mono text-xs font-semibold text-accent flex-shrink-0">8.86 CGPA</span>
+                </div>
+                <div class="text-xs text-secondary mt-1">AIMSR, University of Mumbai · Sep 2025 – Sep 2027</div>
+                <div class="flex flex-wrap gap-2 mt-3">
+                  <span class="chip px-2.5 py-0.5 rounded text-[11px] font-mono">Sem 1: 8.75</span>
+                  <span class="chip px-2.5 py-0.5 rounded text-[11px] font-mono">Sem 2: 8.96</span>
+                  <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-accent-soft text-accent font-semibold">MAH MCA CET 2025: 99.20 %ile</span>
+                </div>
+              </div>
+
+              <div class="theme-surface rounded-2xl p-5">
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="font-semibold text-sm sm:text-base text-primary">B.Com — Taxation &amp; Computers</h4>
+                  <span class="font-mono text-xs font-semibold text-accent flex-shrink-0">9.47 / 10</span>
+                </div>
+                <div class="text-xs text-secondary mt-1">Bhavan's Autonomous College, University of Mumbai · 2022 – 2025</div>
+              </div>
+
+              <div class="theme-surface rounded-2xl p-5">
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="font-semibold text-sm sm:text-base text-primary">Higher Secondary Certificate (HSC)</h4>
+                  <span class="font-mono text-xs font-semibold text-primary flex-shrink-0">85%</span>
+                </div>
+                <div class="text-xs text-secondary mt-1">Durga Devi Saraf College</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Expandable Certifications Accordion -->
+          <details class="theme-surface rounded-2xl group overflow-hidden">
+            <summary class="list-none px-5 py-4 flex items-center justify-between cursor-pointer hover:bg-accent-soft/40 transition-colors">
+              <div>
+                <div class="font-semibold text-sm text-primary">Certifications &amp; Job Simulations</div>
+                <div class="text-xs text-secondary mt-0.5">Power BI · Tableau · SQL · Excel · Python · Datacom</div>
+              </div>
+              <svg class="w-4 h-4 text-accent transition-transform duration-200 group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <div class="px-5 pb-5 pt-3 border-t border-hairline text-xs space-y-2 text-secondary">
+              <div><strong class="text-primary">Power BI Data Modeling with DAX</strong> — Simplilearn</div>
+              <div><strong class="text-primary">Tableau for Data Visualization</strong> — Infosys Springboard</div>
+              <div><strong class="text-primary">SQL for Data Analysis &amp; Data Science</strong> — Simplilearn</div>
+              <div><strong class="text-primary">Microsoft Excel for Data Analyst</strong> — Infosys Springboard</div>
+              <div><strong class="text-primary">Python for Beginners</strong> — Simplilearn &amp; freeCodeCamp</div>
+              <div><strong class="text-primary">Git &amp; GitHub</strong> — WsCube Tech</div>
+              <div><strong class="text-primary">Software Development Job Simulation</strong> — Datacom</div>
+              <div><strong class="text-primary">Google Ads &amp; Digital Marketing</strong> — IIDE / Simplilearn</div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <div class="editorial-rule"></div>
+
+    <!-- =====================================================================
+         6. BEYOND THE DASHBOARDS SECTION (#beyond)
+         ===================================================================== -->
+    <section id="beyond" class="py-16 sm:py-20 reveal">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-accent font-medium">Leadership &amp; Community</span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-primary mt-1">Beyond the Dashboards</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="theme-surface rounded-2xl p-5">
+          <div class="w-9 h-9 rounded-xl bg-accent-soft text-accent flex items-center justify-center mb-4">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/></svg>
+          </div>
+          <h3 class="font-semibold text-sm text-primary">Stage &amp; Placement Leadership</h3>
+          <p class="text-xs text-secondary mt-2 leading-relaxed">
+            Anchored multiple college events and served 2 years as MCA Department Placement Coordinator.
+          </p>
+        </div>
+
+        <div class="theme-surface rounded-2xl p-5">
+          <div class="w-9 h-9 rounded-xl bg-accent-soft text-accent flex items-center justify-center mb-4">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg>
+          </div>
+          <h3 class="font-semibold text-sm text-primary">Hackathon Builder</h3>
+          <p class="text-xs text-secondary mt-2 leading-relaxed">
+            Competed in Smart India Hackathon (SIH) 2025 &amp; 2026 college editions, progressing to further rounds.
+          </p>
+        </div>
+
+        <div class="theme-surface rounded-2xl p-5">
+          <div class="w-9 h-9 rounded-xl bg-accent-2-soft text-accent-2 flex items-center justify-center mb-4">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+          </div>
+          <h3 class="font-semibold text-sm text-primary">Community &amp; Volunteering</h3>
+          <p class="text-xs text-secondary mt-2 leading-relaxed">
+            Technical &amp; SEO volunteering for Gullakari NGO's Diwali exhibition at EY Dadar (30-hour certified volunteering).
+          </p>
+        </div>
+
+        <div class="theme-surface rounded-2xl p-5">
+          <div class="w-9 h-9 rounded-xl bg-accent-2-soft text-accent-2 flex items-center justify-center mb-4">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 01-3.827-5.802"/></svg>
+          </div>
+          <h3 class="font-semibold text-sm text-primary">Multilingual Communication</h3>
+          <p class="text-xs text-secondary mt-2 leading-relaxed">
+            Fluent in English, Hindi, and Marathi (speaking, reading, writing), plus elementary Spanish.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CONTACT & CLEAN FOOTER (#contact) — NO PHONE NUMBER
+         ===================================================================== -->
+    <footer id="contact" class="pt-6 pb-20 reveal">
+      <div class="theme-surface rounded-3xl p-7 sm:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-6 space-y-3">
+            <span class="font-mono text-xs uppercase tracking-widest text-accent font-medium">Get in Touch</span>
+            <h2 class="font-serif text-4xl sm:text-5xl text-primary leading-tight">
+              Let's turn messy data into <span class="italic text-accent">clear decisions.</span>
+            </h2>
+            <p class="text-sm text-secondary leading-relaxed max-w-md">
+              Open to Data Analyst, Business Intelligence, MIS &amp; AI-Driven Analytics opportunities in Mumbai or Remote.
+            </p>
+            <div class="flex flex-wrap items-center gap-2.5 pt-2">
+              <button type="button" onclick="copyEmail()" class="btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-2 cursor-pointer">
+                <span>Copy Email</span>
+                <span class="font-mono text-[11px] opacity-90">paridhisureka2020@gmail.com</span>
+              </button>
+              <a href="mailto:paridhisureka2020@gmail.com" class="btn-secondary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold">
+                Email ↗
+              </a>
+              <a href="assets/Paridhi_Sureka_Data_Analyst_Resume.pdf" download="Paridhi_Sureka_Data_Analyst_Resume.pdf" onclick="handleResumeDownload(event)" class="btn-secondary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold">
+                Resume ↓
+              </a>
+            </div>
+          </div>
+
+          <!-- Organized Link Columns (Profiles, Live Apps, Quick Nav) -->
+          <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-6 text-xs">
+            <div class="space-y-2.5">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">Profiles</div>
+              <a href="https://www.linkedin.com/in/paridhi-sureka-19m05/" target="_blank" rel="noopener noreferrer" class="block text-secondary hover:text-accent transition-colors">LinkedIn ↗</a>
+              <a href="https://github.com/Paridhi005/Paridhi005" target="_blank" rel="noopener noreferrer" class="block text-secondary hover:text-accent transition-colors">GitHub ↗</a>
+              <a href="https://public.tableau.com/app/profile/paridhi005/vizzes" target="_blank" rel="noopener noreferrer" class="block text-secondary hover:text-accent transition-colors">Tableau Public ↗</a>
+            </div>
+
+            <div class="space-y-2.5">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">Live Apps</div>
+              <a href="https://verivis-lite.streamlit.app/" target="_blank" rel="noopener noreferrer" class="block text-secondary hover:text-accent transition-colors">VeriVis Lite ↗</a>
+              <a href="https://note-mind-ai-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="block text-secondary hover:text-accent transition-colors">NoteMind AI ↗</a>
+            </div>
+
+            <div class="space-y-2.5">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">Quick Nav</div>
+              <a href="#work" class="block text-secondary hover:text-accent transition-colors">Work</a>
+              <a href="#experience" class="block text-secondary hover:text-accent transition-colors">Experience</a>
+              <a href="#skills" class="block text-secondary hover:text-accent transition-colors">Skills</a>
+              <a href="#beyond" class="block text-secondary hover:text-accent transition-colors">Beyond Data</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+          <div>© 2026 Paridhi Sureka · Mumbai, India</div>
+          <div class="font-mono text-[11px]">Ready for GitHub Pages (Paridhi005.github.io)</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       BUILT-IN LIVE COLOR PLAYGROUND ("PALETTE STUDIO")
+       Set SHOW_COLOR_STUDIO = false in the script below before publishing!
+       ===================================================================== -->
+  <div id="colorStudioRoot" class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5">
+    <!-- Collapsible Floating Panel -->
+    <div id="colorStudioPanel" class="hidden modal-panel theme-surface rounded-2xl w-80 max-w-[calc(100vw-2.5rem)] p-4 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-hairline pb-2.5">
+        <div>
+          <div class="text-xs font-semibold text-primary flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
+            Palette Studio
+          </div>
+          <div class="text-[10px] font-mono text-muted">Editing: <span id="studioActiveMode" class="text-accent font-semibold">Editorial Light</span></div>
+        </div>
+        <button type="button" onclick="toggleColorStudio()" class="text-muted hover:text-primary p-1 cursor-pointer" aria-label="Close Palette Studio">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- 6 Curated Non-Green Editorial Presets -->
+      <div>
+        <div class="text-[10px] font-mono uppercase tracking-wider text-muted mb-2">6 Editorial Presets</div>
+        <div id="presetGrid" class="grid grid-cols-2 gap-1.5"></div>
+      </div>
+
+      <!-- 4 Live Color Pickers -->
+      <div class="space-y-2 pt-2 border-t border-hairline">
+        <div class="text-[10px] font-mono uppercase tracking-wider text-muted">Fine-Tune Active Mode</div>
+
+        <label class="flex items-center justify-between text-xs text-secondary">
+          <span>Primary Accent</span>
+          <span class="flex items-center gap-2">
+            <span id="hex-accent" class="font-mono text-[11px] text-primary uppercase">#1E40AF</span>
+            <input type="color" id="pick-accent" class="w-7 h-7" />
+          </span>
+        </label>
+
+        <label class="flex items-center justify-between text-xs text-secondary">
+          <span>Secondary Accent</span>
+          <span class="flex items-center gap-2">
+            <span id="hex-accent2" class="font-mono text-[11px] text-primary uppercase">#B45309</span>
+            <input type="color" id="pick-accent2" class="w-7 h-7" />
+          </span>
+        </label>
+
+        <label class="flex items-center justify-between text-xs text-secondary">
+          <span>Page Canvas</span>
+          <span class="flex items-center gap-2">
+            <span id="hex-bg" class="font-mono text-[11px] text-primary uppercase">#FAF8F5</span>
+            <input type="color" id="pick-bg" class="w-7 h-7" />
+          </span>
+        </label>
+
+        <label class="flex items-center justify-between text-xs text-secondary">
+          <span>Card Surface</span>
+          <span class="flex items-center gap-2">
+            <span id="hex-surface" class="font-mono text-[11px] text-primary uppercase">#FFFFFF</span>
+            <input type="color" id="pick-surface" class="w-7 h-7" />
+          </span>
+        </label>
+      </div>
+
+      <!-- Actions: Reset + Copy CSS Theme -->
+      <div class="flex items-center gap-2 pt-2 border-t border-hairline">
+        <button type="button" onclick="resetPalette()" class="btn-secondary flex-1 py-2 rounded-xl text-[11px] font-semibold cursor-pointer">
+          Reset Default
+        </button>
+        <button type="button" onclick="copyCSSTheme()" class="btn-primary flex-1 py-2 rounded-xl text-[11px] font-semibold cursor-pointer">
+          Copy CSS Theme
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating Toggle Button -->
+    <button
+      id="colorStudioToggleBtn"
+      type="button"
+      onclick="toggleColorStudio()"
+      class="theme-surface px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2 text-xs font-semibold text-primary hover:border-[var(--accent)] cursor-pointer"
+      title="Open live color playground"
+    >
+      <span class="flex -space-x-1">
+        <span class="w-3 h-3 rounded-full border border-white/60" style="background-color: var(--accent);"></span>
+        <span class="w-3 h-3 rounded-full border border-white/60" style="background-color: var(--accent-2);"></span>
+      </span>
+      <span>Palette Studio</span>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       INTERACTIVE CASE STUDY MODAL
+       ===================================================================== -->
+  <div
+    id="caseStudyModal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6"
+    style="background-color: var(--modal-backdrop); backdrop-filter: blur(6px);"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-panel theme-surface rounded-3xl w-full max-w-3xl max-h-[88vh] overflow-y-auto p-6 sm:p-8 relative" onclick="event.stopPropagation()">
+      <button
+        type="button"
+        onclick="closeCaseStudy()"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full theme-surface-alt flex items-center justify-center text-secondary hover:text-primary cursor-pointer"
+        aria-label="Close case study"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION
+       ===================================================================== -->
+  <div
+    id="toast"
+    class="fixed bottom-20 right-5 z-50 hidden theme-surface px-4 py-2.5 rounded-xl shadow-xl text-xs font-medium text-primary border-l-4"
+    style="border-left-color: var(--accent);"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <!-- =====================================================================
+       PORTFOLIO INTERACTIVITY & PALETTE STUDIO SCRIPT
+       ===================================================================== -->
+  <script>
+    // =========================================================================
+    // PUBLISH FLAG: Change this to `false` before publishing to GitHub Pages
+    // to hide the floating Palette Studio widget from visitors!
+    // =========================================================================
+    const SHOW_COLOR_STUDIO = true;
+
+    /* -----------------------------------------------------------------------
+       1. CURATED NON-GREEN EDITORIAL PRESETS (Light + Dark paired)
+       ----------------------------------------------------------------------- */
+    const THEME_PRESETS = [
+      {
+        id: 'cobalt',
+        name: 'Editorial Cobalt',
+        light: { accent: '#1E40AF', accent2: '#B45309', bg: '#FAF8F5', surface: '#FFFFFF' },
+        dark:  { accent: '#60A5FA', accent2: '#F59E0B', bg: '#0B0F19', surface: '#121826' }
+      },
+      {
+        id: 'terracotta',
+        name: 'Terracotta & Ink',
+        light: { accent: '#B84A27', accent2: '#1F2937', bg: '#FAF7F2', surface: '#FFFFFF' },
+        dark:  { accent: '#F97316', accent2: '#E2E8F0', bg: '#110E0D', surface: '#1B1614' }
+      },
+      {
+        id: 'plum',
+        name: 'Royal Plum',
+        light: { accent: '#7E22CE', accent2: '#C2410C', bg: '#FAF8FC', surface: '#FFFFFF' },
+        dark:  { accent: '#C084FC', accent2: '#FB923C', bg: '#0E0B16', surface: '#171224' }
+      },
+      {
+        id: 'navy',
+        name: 'Oxford Navy & Gold',
+        light: { accent: '#1B365D', accent2: '#B78328', bg: '#F8F9FB', surface: '#FFFFFF' },
+        dark:  { accent: '#7DD3FC', accent2: '#EAB308', bg: '#09111E', surface: '#111C2E' }
+      },
+      {
+        id: 'burgundy',
+        name: 'Editorial Burgundy',
+        light: { accent: '#9F1239', accent2: '#334155', bg: '#FCF8F8', surface: '#FFFFFF' },
+        dark:  { accent: '#FB7185', accent2: '#94A3B8', bg: '#140B0E', surface: '#1F1216' }
+      },
+      {
+        id: 'monochrome',
+        name: 'Swiss Monochrome',
+        light: { accent: '#18181B', accent2: '#2563EB', bg: '#FFFFFF', surface: '#FAFAFA' },
+        dark:  { accent: '#F4F4F5', accent2: '#60A5FA', bg: '#09090B', surface: '#18181B' }
+      }
+    ];
+
+    // Live mutable state for both modes
+    let customPalette = {
+      light: { ...THEME_PRESETS[0].light },
+      dark:  { ...THEME_PRESETS[0].dark }
+    };
+
+    /* -----------------------------------------------------------------------
+       2. COLOR UTILITIES (Hex -> RGBA & Contrast Calculator)
+       ----------------------------------------------------------------------- */
+    function hexToRgb(hex) {
+      const clean = hex.replace('#', '');
+      const full = clean.length === 3 ? clean.split('').map(c => c + c).join('') : clean;
+      const num = parseInt(full, 16);
+      return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
+    }
+
+    function hexToRgba(hex, alpha) {
+      const { r, g, b } = hexToRgb(hex);
+      return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+    }
+
+    function getContrastColor(hex) {
+      const { r, g, b } = hexToRgb(hex);
+      const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+      return luminance > 0.62 ? '#0B0F19' : '#FFFFFF';
+    }
+
+    function applyPaletteForCurrentMode() {
+      const mode = document.documentElement.getAttribute('data-theme') || 'light';
+      const p = customPalette[mode];
+      const root = document.documentElement.style;
+
+      root.setProperty('--accent', p.accent);
+      root.setProperty('--accent-soft', hexToRgba(p.accent, mode === 'dark' ? 0.15 : 0.10));
+      root.setProperty('--accent-contrast', getContrastColor(p.accent));
+      root.setProperty('--accent-2', p.accent2);
+      root.setProperty('--accent-2-soft', hexToRgba(p.accent2, mode === 'dark' ? 0.15 : 0.10));
+      root.setProperty('--bg', p.bg);
+      root.setProperty('--surface', p.surface);
+      root.setProperty('--nav-bg', hexToRgba(p.bg, 0.88));
+
+      // Sync Palette Studio inputs
+      if (SHOW_COLOR_STUDIO) {
+        document.getElementById('studioActiveMode').textContent = mode === 'dark' ? 'Executive Dark' : 'Editorial Light';
+        document.getElementById('pick-accent').value = p.accent;
+        document.getElementById('hex-accent').textContent = p.accent;
+        document.getElementById('pick-accent2').value = p.accent2;
+        document.getElementById('hex-accent2').textContent = p.accent2;
+        document.getElementById('pick-bg').value = p.bg;
+        document.getElementById('hex-bg').textContent = p.bg;
+        document.getElementById('pick-surface').value = p.surface;
+        document.getElementById('hex-surface').textContent = p.surface;
+      }
+    }
+
+    /* -----------------------------------------------------------------------
+       3. DUAL-THEME CONTROLLER (Default = Editorial Light)
+       ----------------------------------------------------------------------- */
+    const sunSVG = `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>`;
+    const moonSVG = `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>`;
+
+    function setTheme(mode) {
+      document.documentElement.setAttribute('data-theme', mode);
+      try { localStorage.setItem('paridhi-theme-mode', mode); } catch (e) {}
+      const isDark = mode === 'dark';
+      document.getElementById('themeIcon').innerHTML = isDark ? moonSVG : sunSVG;
+      document.getElementById('themeLabel').textContent = isDark ? 'Executive Dark' : 'Editorial Light';
+      applyPaletteForCurrentMode();
+    }
+
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
+      setTheme(current === 'light' ? 'dark' : 'light');
+    });
+
+    /* -----------------------------------------------------------------------
+       4. PALETTE STUDIO INITIALIZATION & ACTIONS
+       ----------------------------------------------------------------------- */
+    function initColorStudio() {
+      const root = document.getElementById('colorStudioRoot');
+      if (!SHOW_COLOR_STUDIO) {
+        root.style.display = 'none';
+        return;
+      }
+
+      const grid = document.getElementById('presetGrid');
+      grid.innerHTML = THEME_PRESETS.map(preset => `
+        <button
+          type="button"
+          onclick="applyPreset('${preset.id}')"
+          class="chip px-2.5 py-2 rounded-xl text-left text-[11px] font-medium flex items-center gap-2 hover:border-[var(--accent)] cursor-pointer"
+        >
+          <span class="flex -space-x-1 flex-shrink-0">
+            <span class="w-3 h-3 rounded-full border border-white/50" style="background:${preset.light.accent}"></span>
+            <span class="w-3 h-3 rounded-full border border-white/50" style="background:${preset.light.accent2}"></span>
+          </span>
+          <span class="truncate">${preset.name}</span>
+        </button>
+      `).join('');
+
+      const bindPicker = (id, key) => {
+        document.getElementById(id).addEventListener('input', (e) => {
+          const mode = document.documentElement.getAttribute('data-theme') || 'light';
+          customPalette[mode][key] = e.target.value;
+          applyPaletteForCurrentMode();
+        });
+      };
+
+      bindPicker('pick-accent', 'accent');
+      bindPicker('pick-accent2', 'accent2');
+      bindPicker('pick-bg', 'bg');
+      bindPicker('pick-surface', 'surface');
+    }
+
+    function toggleColorStudio() {
+      document.getElementById('colorStudioPanel').classList.toggle('hidden');
+    }
+
+    function applyPreset(id) {
+      const preset = THEME_PRESETS.find(p => p.id === id);
+      if (!preset) return;
+      customPalette.light = { ...preset.light };
+      customPalette.dark = { ...preset.dark };
+      applyPaletteForCurrentMode();
+      showToast(`Applied "${preset.name}" preset`);
+    }
+
+    function resetPalette() {
+      applyPreset('cobalt');
+      showToast('Reset to Editorial Cobalt default');
+    }
+
+    function copyCSSTheme() {
+      const l = customPalette.light;
+      const d = customPalette.dark;
+      const cssSnippet = `:root,
+[data-theme="light"] {
+  --bg: ${l.bg};
+  --surface: ${l.surface};
+  --nav-bg: ${hexToRgba(l.bg, 0.88)};
+  --accent: ${l.accent};
+  --accent-soft: ${hexToRgba(l.accent, 0.10)};
+  --accent-contrast: ${getContrastColor(l.accent)};
+  --accent-2: ${l.accent2};
+  --accent-2-soft: ${hexToRgba(l.accent2, 0.10)};
+}
+
+[data-theme="dark"] {
+  --bg: ${d.bg};
+  --surface: ${d.surface};
+  --nav-bg: ${hexToRgba(d.bg, 0.84)};
+  --accent: ${d.accent};
+  --accent-soft: ${hexToRgba(d.accent, 0.15)};
+  --accent-contrast: ${getContrastColor(d.accent)};
+  --accent-2: ${d.accent2};
+  --accent-2-soft: ${hexToRgba(d.accent2, 0.15)};
+}`;
+      copyText(cssSnippet, 'CSS theme copied! Paste into <style> in index.html.');
+    }
+
+    /* -----------------------------------------------------------------------
+       5. CASE STUDY DATA STORE
+       ----------------------------------------------------------------------- */
+    const CASE_STUDIES = {
+      'verivis-lite': {
+        tag: 'Flagship Research · Dec 2026',
+        title: 'VeriVis Lite — BI Auditing & Auto-Repair Engine',
+        subtitle: 'Python · DuckDB · SciPy · Pandas · Streamlit',
+        kpis: [
+          { value: '98.8%', label: 'F1-Score (60 cases)' },
+          { value: '98.3% vs 63.3%', label: 'vs. Gemini VLM' },
+          { value: '541,000', label: 'Max Rows Audited' }
+        ],
+        links: [
+          { label: 'Live Demo ↗', url: 'https://verivis-lite.streamlit.app/', primary: true },
+          { label: 'GitHub Repo ↗', url: 'https://github.com/Ashutoshpandey636/verivis-lite', primary: false }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'BI dashboards and AI-generated charts frequently hide silent data integrity errors—such as dropped rows, Simpson\'s paradox, and visual distortions—that vision-only LLMs fail to catch from pixels alone.' },
+          { num: '02', heading: 'Data Preparation', body: 'Engineered a provenance-grounded 3-layer audit pipeline in Streamlit backed by DuckDB, Pandas, and SciPy, stress-tested across Supply Chain and Retail transaction datasets up to 541,000 rows.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Led Layer 1 Data Integrity & Benchmarking: built deterministic statistical checks for row drops, aggregation reversals, and skewness, paired with auto-repair logic and a 60-case evaluation benchmark.' },
+          { num: '04', heading: 'Key Findings & Impact', body: 'Achieved a 98.8% F1-score and 98.3% accuracy vs. 63.3% for a Gemini vision-only baseline (p = 9.54e-7), with 5× fewer false-positive alarms.' }
+        ]
+      },
+      'powerbi-survey': {
+        tag: 'BI & Dashboards · Nov 2026',
+        title: 'Data Professional Survey Breakdown',
+        subtitle: 'Power BI · Power Query · DAX · Data Modeling',
+        kpis: [
+          { value: '630', label: 'Global Respondents' },
+          { value: '~$94K', label: 'Data Scientist Avg' },
+          { value: '5.74 / 4.27', label: 'WLB vs. Salary Sat.' }
+        ],
+        links: [
+          { label: 'GitHub Repo ↗', url: 'https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio/tree/main/03-Power-BI-Projects', primary: true },
+          { label: 'Project README ↗', url: 'https://github.com/Paridhi005/Power-BI-Data-Analytics-Portfolio/blob/main/03-Power-BI-Projects/README.md', primary: false }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'How do compensation, programming language preferences, career entry difficulty, and satisfaction compare across global data roles?' },
+          { num: '02', heading: 'Data Preparation', body: 'Cleaned 630 survey responses across 27 fields in Power Query: standardized free-text titles, parsed salary brackets into numeric midpoints, and removed irrelevant metadata.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Built a relational Power BI model with KPI cards, country treemap, entry-difficulty donut chart, satisfaction gauges, language column chart, and salary-by-title bar chart.' },
+          { num: '04', heading: 'Key Findings & Impact', body: 'Data Scientists led average pay (~$94K); Python led with 400+ votes; 42.7% rated entry as neither easy nor difficult; Work/Life Balance (5.74/10) outpaced Salary Satisfaction (4.27/10).' }
+        ]
+      },
+      'sql-layoffs': {
+        tag: 'SQL & Python · Oct 2026',
+        title: 'Global Layoffs: SQL Cleaning & Trend EDA',
+        subtitle: 'MySQL · CTEs · Window Functions · DENSE_RANK',
+        kpis: [
+          { value: '80,998', label: '2020 Layoffs Analyzed' },
+          { value: '~65%', label: 'Hit in Apr–May 2020' },
+          { value: '2 Stages', label: 'Cleaning + EDA' }
+        ],
+        links: [
+          { label: 'Full SQL Repo ↗', url: 'https://github.com/Paridhi005/MySQL-Data-Analysis-Portfolio', primary: true },
+          { label: 'Cleaning Script ↗', url: 'https://github.com/Paridhi005/MySQL-Data-Analysis-Portfolio/tree/main/04-Data-Cleaning-Project', primary: false }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'How can raw global layoffs data be systematically cleaned in MySQL, and what structural shifts occurred across industries and top employers from 2020 to 2022?' },
+          { num: '02', heading: 'Data Preparation', body: 'Used staging tables to preserve raw data; deduplicated via ROW_NUMBER() OVER (PARTITION BY ...); normalized company, industry, and country strings; parsed dates via STR_TO_DATE(); imputed missing industries via self-joins.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Authored multi-step CTEs, rolling monthly SUM() window totals, and DENSE_RANK() partitions to rank the top 5 companies by layoffs each year.' },
+          { num: '04', heading: 'Key Findings & Impact', body: '~65% of 2020\'s 80,998 layoffs hit in Apr–May; Consumer (45,182) & Retail (43,613) led losses; top-5 shifted from 2020 Travel (Uber: 7,525; Booking.com: 4,375) to 2022 Big Tech (Meta: 11,000; Amazon: 10,150).' }
+        ]
+      },
+      'tableau-stories': {
+        tag: 'BI & Dashboards · 2026',
+        title: 'Tableau Visual Stories: Rental Analysis & Happiness Index',
+        subtitle: 'Tableau Public · Calculated Fields · Maps · Stories',
+        kpis: [
+          { value: '2 Live', label: 'Tableau Public Vizzes' },
+          { value: 'Multi-View', label: 'Rental Dashboard' },
+          { value: 'Story Mode', label: 'Happiness Index' }
+        ],
+        links: [
+          { label: 'Rental Analysis Viz ↗', url: 'https://public.tableau.com/app/profile/paridhi005/viz/RentalAnalysis_17945818122090/Dashboard1', primary: true },
+          { label: 'Happiness Story ↗', url: 'https://public.tableau.com/app/profile/paridhi005/viz/HappinessIndex_17945799443710/HappinessIndexStory', primary: false },
+          { label: 'GitHub Repo ↗', url: 'https://github.com/Paridhi005/Tableau-Data-Visualization-Portfolio', primary: false }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'How can multi-dimensional rental market metrics and cross-regional happiness scores be presented interactively for rapid executive exploration?' },
+          { num: '02', heading: 'Data Preparation', body: 'Structured geographic hierarchies, calculated fields, and comparative measures in Tableau for smooth cross-filtering.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Built an interactive multi-view Rental Analysis dashboard and a sequential Tableau Story for the Happiness Index.' },
+          { num: '04', heading: 'Key Findings & Impact', body: 'Published live on Tableau Public for browser-based regional and rental comparisons.' }
+        ]
+      },
+      'python-scraping': {
+        tag: 'SQL & Python · Dec 2026',
+        title: 'Python Automation & Web Scraping Suite',
+        subtitle: 'Python · BeautifulSoup · Requests · Pandas · Jupyter',
+        kpis: [
+          { value: 'HTML → CSV', label: 'Financial Scraper' },
+          { value: 'Auto-Sort', label: 'File Automation' },
+          { value: '8+ Notebooks', label: 'Core Python' }
+        ],
+        links: [
+          { label: 'GitHub Repo ↗', url: 'https://github.com/Paridhi005/Python-Programming-Portfolio', primary: true }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'How can unstructured corporate financial tables on the web and repetitive local directory tasks be automated cleanly in Python?' },
+          { num: '02', heading: 'Data Preparation', body: 'Scraped Wikipedia\'s largest Indian companies table using Requests and BeautifulSoup, parsing rank, industry, revenue, growth, profit, headquarters, and state-controlled status.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Transformed parsed HTML into clean Pandas DataFrames exported to CSV, alongside an Automated File Sorter utility classifying local files by extension.' },
+          { num: '04', heading: 'Key Findings & Impact', body: 'Automated structured corporate data extraction and local file organization across 8+ documented Jupyter notebooks.' }
+        ]
+      },
+      'excel-bikes': {
+        tag: 'BI & Dashboards · Nov 2026',
+        title: 'Bike Sales Interactive Dashboard',
+        subtitle: 'Microsoft Excel · Pivot Tables · Slicers · Dynamic KPIs',
+        kpis: [
+          { value: '1,000 Rows', label: 'Retail Dataset' },
+          { value: 'Slicers', label: 'Dynamic Filtering' },
+          { value: '3 Views', label: 'Income · Age · Commute' }
+        ],
+        links: [
+          { label: 'GitHub Repo ↗', url: 'https://github.com/Paridhi005/Excel-Data-Analysis-Portfolio/tree/main/03-Excel-Projects', primary: true }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'Which customer segments across income, age brackets, region, and commute distance drive bicycle purchases?' },
+          { num: '02', heading: 'Data Preparation', body: 'Cleaned 1,000 retail sales records, standardized categorical labels, and created custom age-bracket groupings via Excel formulas.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Built linked Pivot Tables, executive charts, and interactive Slicers (Region, Education, Marital Status) for simultaneous KPI filtering.' },
+          { num: '04', heading: 'Key Findings & Impact', body: 'Delivered a clean, slicer-driven executive Excel dashboard highlighting purchase propensity by income level and commute distance.' }
+        ]
+      },
+      'notemind-ai': {
+        tag: 'AI & Engineering · Jul 2026',
+        title: 'NoteMind AI — Academic Knowledge Assistant',
+        subtitle: 'MongoDB · Express · React · Node.js · Gemini API',
+        kpis: [
+          { value: 'Live App', label: 'Deployed on Vercel' },
+          { value: 'MERN + AI', label: 'Full-Stack Build' },
+          { value: 'JWT Auth', label: 'Secure Storage' }
+        ],
+        links: [
+          { label: 'Live Demo ↗', url: 'https://note-mind-ai-ten.vercel.app/', primary: true },
+          { label: 'GitHub Repo ↗', url: 'https://github.com/Paridhi005/NoteMind-AI', primary: false }
+        ],
+        sections: [
+          { num: '01', heading: 'Business Question', body: 'How can static academic PDFs and lecture notes be converted into an interactive, searchable study workspace powered by generative AI?' },
+          { num: '02', heading: 'Data Preparation', body: 'Built PDF/note ingestion, subject-wise organization, search, and JWT-authenticated MongoDB persistence.' },
+          { num: '03', heading: 'Methodology & Tools', body: 'Integrated the Gemini API for automated document summarization, context-aware Q&A, and AI-generated quizzes and flashcards.' },
+          { num: '04', heading: 'Key Findings & Impact', body: 'Shipped a live full-stack generative AI web application on Vercel.' }
+        ]
+      }
+    };
+
+    /* -----------------------------------------------------------------------
+       6. INTERACTIVE SKILLS -> SCROLL & HIGHLIGHT WORK PROJECTS
+       ----------------------------------------------------------------------- */
+    const SKILL_MAP = {
+      'MySQL': ['sql-layoffs'],
+      'DuckDB': ['verivis-lite'],
+      'MongoDB': ['notemind-ai'],
+      'Power BI': ['powerbi-survey'],
+      'DAX': ['powerbi-survey'],
+      'Tableau': ['tableau-stories'],
+      'Streamlit': ['verivis-lite'],
+      'Python': ['verivis-lite', 'python-scraping'],
+      'Pandas': ['verivis-lite', 'python-scraping'],
+      'SciPy': ['verivis-lite'],
+      'BeautifulSoup': ['python-scraping'],
+      'Excel': ['excel-bikes'],
+      'Gemini API': ['notemind-ai']
+    };
+
+    function clearSkillHighlight() {
+      document.querySelectorAll('.project-item').forEach(el => {
+        el.classList.remove('card-highlighted');
+        el.style.display = '';
+      });
+      document.querySelectorAll('.skill-chip').forEach(c => c.classList.remove('chip-active'));
+      document.getElementById('activeSkillBanner').classList.add('hidden');
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('chip-active'));
+      document.querySelector('.filter-btn[data-filter="all"]').classList.add('chip-active');
+    }
+
+    document.querySelectorAll('.skill-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        const skill = chip.getAttribute('data-skill');
+        const matchedIds = SKILL_MAP[skill] || [];
+
+        document.querySelectorAll('.skill-chip').forEach(c => c.classList.remove('chip-active'));
+        chip.classList.add('chip-active');
+
+        // Reset category filter to All so matched cards are visible
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('chip-active'));
+        document.querySelector('.filter-btn[data-filter="all"]').classList.add('chip-active');
+
+        document.querySelectorAll('.project-item').forEach(card => {
+          const id = card.getAttribute('data-project-id');
+          card.style.display = '';
+          if (matchedIds.includes(id)) {
+            card.classList.add('card-highlighted');
+          } else {
+            card.classList.remove('card-highlighted');
+          }
+        });
+
+        document.getElementById('activeSkillName').textContent = skill;
+        document.getElementById('activeSkillBanner').classList.remove('hidden');
+
+        // Smooth scroll to Work section
+        document.getElementById('work').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        showToast(`Highlighted ${matchedIds.length} project${matchedIds.length > 1 ? 's' : ''} using ${skill}`);
+      });
+    });
+
+    /* -----------------------------------------------------------------------
+       7. PROJECT CATEGORY FILTERING
+       ----------------------------------------------------------------------- */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.getElementById('activeSkillBanner').classList.add('hidden');
+        document.querySelectorAll('.project-item').forEach(c => c.classList.remove('card-highlighted'));
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('chip-active'));
+        btn.classList.add('chip-active');
+
+        document.querySelectorAll('.project-item').forEach(card => {
+          const cats = (card.getAttribute('data-categories') || '').split(' ');
+          card.style.display = (filter === 'all' || cats.includes(filter)) ? '' : 'none';
+        });
+      });
+    });
+
+    /* -----------------------------------------------------------------------
+       8. CASE STUDY MODAL CONTROLLER
+       ----------------------------------------------------------------------- */
+    const modal = document.getElementById('caseStudyModal');
+    const modalBody = document.getElementById('modalBody');
+
+    function openCaseStudy(id) {
+      const cs = CASE_STUDIES[id];
+      if (!cs) return;
+
+      const kpiHTML = cs.kpis.map(k => `
+        <div class="theme-surface-alt rounded-xl p-3">
+          <div class="font-mono text-base sm:text-lg font-semibold text-accent">${k.value}</div>
+          <div class="text-[11px] text-secondary mt-0.5">${k.label}</div>
+        </div>
+      `).join('');
+
+      const linksHTML = cs.links.map(l => `
+        <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="${l.primary ? 'btn-primary' : 'btn-secondary'} px-4 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+          ${l.label}
+        </a>
+      `).join('');
+
+      const sectionsHTML = cs.sections.map(s => `
+        <div class="pt-4 border-t border-hairline">
+          <div class="flex items-center gap-2 mb-1.5">
+            <span class="font-mono text-[11px] font-semibold text-accent">${s.num}</span>
+            <h4 class="text-sm font-semibold text-primary">${s.heading}</h4>
+          </div>
+          <p class="text-xs sm:text-sm text-secondary leading-relaxed">${s.body}</p>
+        </div>
+      `).join('');
+
+      modalBody.innerHTML = `
+        <div class="pr-8">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-accent font-semibold">${cs.tag}</span>
+          <h3 id="modalTitle" class="font-serif text-3xl sm:text-4xl text-primary mt-1 leading-tight">${cs.title}</h3>
+          <p class="font-mono text-xs text-muted mt-1.5">${cs.subtitle}</p>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5 my-5">${kpiHTML}</div>
+        <div class="flex flex-wrap gap-2.5 mb-6">${linksHTML}</div>
+        <div class="space-y-4">${sectionsHTML}</div>
+      `;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCaseStudy() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    modal.addEventListener('click', closeCaseStudy);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeCaseStudy();
+    });
+
+    /* -----------------------------------------------------------------------
+       9. MOBILE MENU, CLIPBOARD, RESUME & TOAST HELPERS
+       ----------------------------------------------------------------------- */
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
+    }
+
+    function copyText(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast(text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copyEmail() {
+      copyText('paridhisureka2020@gmail.com', 'Email copied: paridhisureka2020@gmail.com');
+    }
+
+    function handleResumeDownload(event) {
+      if (window.location.protocol === 'about:' || window.location.protocol === 'blob:' || window.location.hostname === '') {
+        event.preventDefault();
+        showToast('Upload Paridhi_Sureka_Data_Analyst_Resume.pdf into /assets/ for 1-click download on GitHub Pages.');
+      }
+    }
+
+    /* -----------------------------------------------------------------------
+       10. BOOTSTRAP ON LOAD
+       ----------------------------------------------------------------------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      initColorStudio();
+
+      // Default strictly to Editorial Light unless user previously toggled
+      let savedMode = 'light';
+      try { savedMode = localStorage.getItem('paridhi-theme-mode') || 'light'; } catch (e) {}
+      setTheme(savedMode);
+
+      // Scroll Reveal
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach(el => observer.observe(el));
+      } else {
+        reveals.forEach(el => el.classList.add('visible'));
+      }
+    });
+  </script>
+</body>
+</html>
